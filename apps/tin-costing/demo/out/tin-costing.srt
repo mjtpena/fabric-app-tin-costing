@@ -1,0 +1,63 @@
+1
+00:00:03,207 --> 00:00:06,690
+Gift tins at the winter fair are often priced by guesswork,
+
+2
+00:00:06,690 --> 00:00:11,177
+and when butter jumps thirty-eight percent, the margin disappears overnight.
+
+3
+00:00:11,627 --> 00:00:19,239
+Tin Costing turns each product into an embossed biscuit-tin lid: inner arcs show every ingredient,
+
+4
+00:00:19,239 --> 00:00:26,152
+middle arcs show packaging, labour, energy and overhead, and the outer ring shows margin.
+
+5
+00:00:26,602 --> 00:00:30,602
+A dashed ghost outline marks last month’s cost, while the
+
+6
+00:00:30,602 --> 00:00:34,882
+rack below orders every tin from weakest margin to strongest.
+
+7
+00:00:35,965 --> 00:00:39,277
+Switching to the Sensitivity lens shows which
+
+8
+00:00:39,277 --> 00:00:42,295
+tins move most when an ingredient spikes.
+
+9
+00:00:42,745 --> 00:00:46,614
+In the Today panel, Dark Chocolate Florentines is flagged as
+
+10
+00:00:46,614 --> 00:00:50,355
+priced under cost; selecting it brings its lid into focus.
+
+11
+00:00:51,156 --> 00:00:54,205
+On the What-if dial, the sensitivity tornado
+
+12
+00:00:54,205 --> 00:00:57,946
+ranks Unsalted Butter first for All-Butter Shortbread.
+
+13
+00:00:58,396 --> 00:01:02,117
+Dragging the price-shock dial immediately shows the new
+
+14
+00:01:02,117 --> 00:01:05,026
+cost per tin, margin, and break-even price.
+
+15
+00:01:05,838 --> 00:01:11,491
+When the treasurer updates a supply price by more than ten percent, a note is
+
+16
+00:01:11,491 --> 00:01:18,758
+required, a PriceChange record is written, and every dependent tin is marked stale until re-priced.
